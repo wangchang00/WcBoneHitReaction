@@ -1,0 +1,6 @@
+# Keep packaged files byte-identical to the release across Git clients.
+ProceduralBoneHit/** -text
+*.dll binary
+*.pdb binary
+*.obj binary
+*.lib binary

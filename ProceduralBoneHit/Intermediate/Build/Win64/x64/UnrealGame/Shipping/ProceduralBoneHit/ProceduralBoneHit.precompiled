@@ -1,0 +1,15 @@
+{
+	"OutputFiles": [
+		"Module.ProceduralBoneHit.cpp.obj",
+		"AnimNode_WcBoneHitReaction.cpp.obj",
+		"ProceduralBoneHit.cpp.obj",
+		"WcBoneHitForceSolver.cpp.obj",
+		"WcBoneHitPoseSolver.cpp.obj",
+		"WcBoneHitReactionCalculator.cpp.obj",
+		"WcBoneHitReactionComponent.cpp.obj",
+		"WcBoneHitReactionConfig.cpp.obj",
+		"WcBoneHitResponse.cpp.obj",
+		"WcBoneHitWorldSubsystem.cpp.obj"
+	],
+	"ToolChainVersion": "14.44.35230"
+}

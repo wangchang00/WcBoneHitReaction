@@ -1,0 +1,14 @@
+# Local editor and IDE state
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.user
+*.VC.db
+Thumbs.db
+.DS_Store
+
+# Unreal local caches. The plugin ships its Binaries and Intermediate directories.
+Saved/
+DerivedDataCache/

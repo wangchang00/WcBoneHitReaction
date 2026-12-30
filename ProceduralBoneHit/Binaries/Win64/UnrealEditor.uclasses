@@ -1,0 +1,37 @@
+{
+  "BuildId": "61469031",
+  "Modules": {
+    "ProceduralBoneHit": {
+      "Classes": [
+        "WcBoneHitReactionComponent",
+        "WcBoneHitReactionConfig",
+        "WcBoneHitWorldSubsystem"
+      ],
+      "Structs": [
+        "AnimNode_WcBoneHitReaction",
+        "WcBoneHitInheritance",
+        "WcBoneHitLink",
+        "WcBoneHitRegion"
+      ],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    },
+    "ProceduralBoneHitEditor": {
+      "Classes": [],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    },
+    "ProceduralBoneHitGraph": {
+      "Classes": [
+        "AnimGraphNode_WcBoneHitReaction"
+      ],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}

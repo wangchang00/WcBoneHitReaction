@@ -1,0 +1,16 @@
+{
+  "Classes": [
+    "WcBoneHitReactionComponent",
+    "WcBoneHitReactionConfig",
+    "WcBoneHitWorldSubsystem"
+  ],
+  "Structs": [
+    "AnimNode_WcBoneHitReaction",
+    "WcBoneHitInheritance",
+    "WcBoneHitLink",
+    "WcBoneHitRegion"
+  ],
+  "Enums": [],
+  "Delegates": [],
+  "ScriptNames": {}
+}
