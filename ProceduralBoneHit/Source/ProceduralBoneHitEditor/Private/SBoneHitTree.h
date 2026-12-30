@@ -22,7 +22,6 @@ public:
 	void DeselectFiltered();
 
 private:
-	friend class FWcBoneHitEditorTest;
 	struct FNode
 	{
 		FName Name;

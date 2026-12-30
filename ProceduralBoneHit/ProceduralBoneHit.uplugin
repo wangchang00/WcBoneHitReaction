@@ -1,33 +1,26 @@
 {
-	"FileVersion": 3,
-	"Version": 1,
-	"VersionName": "1.0.0",
-	"FriendlyName": "Wc Procedural Bone Hit",
-	"Description": "Layer local bone hit reactions onto animation poses. Includes an interactive configuration editor.",
-	"Category": "Animation",
-	"CreatedBy": "",
-	"CreatedByURL": "",
-	"DocsURL": "",
-	"MarketplaceURL": "",
-	"SupportURL": "",
-	"EngineVersion": "5.9.0",
-	"CanContainContent": false,
-	"Installed": true,
-	"Modules": [
-		{
-			"Name": "ProceduralBoneHit",
-			"Type": "Runtime",
-			"LoadingPhase": "PreDefault"
-		},
-		{
-			"Name": "ProceduralBoneHitGraph",
-			"Type": "UncookedOnly",
-			"LoadingPhase": "PreDefault"
-		},
-		{
-			"Name": "ProceduralBoneHitEditor",
-			"Type": "Editor",
-			"LoadingPhase": "PostEngineInit"
-		}
-	]
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "Wc Procedural Bone Hit",
+  "Description": "Layer local bone hit reactions onto animation poses. Includes an interactive configuration editor.",
+  "Category": "Animation",
+  "CanContainContent": false,
+  "Modules": [
+    {
+      "Name": "ProceduralBoneHit",
+      "Type": "Runtime",
+      "LoadingPhase": "PreDefault"
+    },
+    {
+      "Name": "ProceduralBoneHitGraph",
+      "Type": "UncookedOnly",
+      "LoadingPhase": "PreDefault"
+    },
+    {
+      "Name": "ProceduralBoneHitEditor",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit"
+    }
+  ]
 }

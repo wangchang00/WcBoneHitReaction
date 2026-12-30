@@ -1,9 +1,0 @@
-{
-	"BuildId": "61469031",
-	"Modules": 
-	{
-		"ProceduralBoneHit": "UnrealEditor-ProceduralBoneHit.dll",
-		"ProceduralBoneHitEditor": "UnrealEditor-ProceduralBoneHitEditor.dll",
-		"ProceduralBoneHitGraph": "UnrealEditor-ProceduralBoneHitGraph.dll"
-	}
-}

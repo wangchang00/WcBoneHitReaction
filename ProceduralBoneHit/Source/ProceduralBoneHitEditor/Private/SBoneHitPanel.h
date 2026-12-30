@@ -20,7 +20,6 @@ public:
 	virtual ~SBoneHitPanel() override;
 
 private:
-	friend class FWcBoneHitEditorTest;
 	FText Text(const TCHAR* Value) const;
 	TSharedRef<SWidget> Label(const TCHAR* Value) const;
 	TSharedRef<SWidget> Choice(const TCHAR* Value, TFunction<bool()> IsSelected, TFunction<void()> Select) const;

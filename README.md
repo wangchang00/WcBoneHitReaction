@@ -2,7 +2,7 @@
 
 UE 5.9 程序化骨骼受击插件。命中后，受击方调用一次 `AddHit`，动画节点就会在当前姿势上叠加局部旋转、延迟和回弹。连续命中可以叠加，每根骨骼的旋转幅度都有上限。
 
-**[下载 v1.0.0 预编译插件 · UE 5.9 Win64](https://github.com/wangchang00/WcBoneHitReaction/releases/download/v1.0.0/ProceduralBoneHit-UE5.9-Win64.zip)** · [浏览源码](ProceduralBoneHit/Source/) · [下载 main 分支](https://github.com/wangchang00/WcBoneHitReaction/archive/refs/heads/main.zip)
+**[下载 v1.0.0 预编译插件 · UE 5.9 Win64](https://github.com/wangchang00/WcBoneHitReaction/releases/download/v1.0.0/ProceduralBoneHit-UE5.9-Win64.zip)** · [浏览源码](ProceduralBoneHit/Source/) · [下载源码版](https://github.com/wangchang00/WcBoneHitReaction/archive/refs/heads/main.zip)
 
 [安装与接入](#安装与接入) · [蓝图接口](#蓝图接口) · [配置与预览](#配置与预览) · [常见问题](#常见问题) · [计算原理](#计算原理)
 
@@ -12,25 +12,18 @@ UE 5.9 程序化骨骼受击插件。命中后，受击方调用一次 `AddHit`�
 
 ### 1. 安装插件
 
-预编译包适用于 **UE 5.9.0 Win64**，编辑器 Build ID 为 `61469031`。其他引擎构建或平台可能需要重新编译。
+根据项目选择一个版本。
 
-1. 关闭 UE 编辑器。下载上方预编译 ZIP 并解压，或克隆 `main` 分支。使用 GitHub 的 **Code → Download ZIP** 时，先进入解压后的 `WcBoneHitReaction-main` 目录。
-2. 将整个 [ProceduralBoneHit](ProceduralBoneHit/) 文件夹复制到工程的 `Plugins` 目录。若目录不存在，先在 `.uproject` 同级创建它。复制后的目录应如下所示。
+| 版本 | 适用场景 | 获取方式 |
+| --- | --- | --- |
+| 预编译版 | UE 5.9.0 Win64，编辑器 Build ID 为 `61469031` | 下载 [v1.0.0 插件 ZIP](https://github.com/wangchang00/WcBoneHitReaction/releases/download/v1.0.0/ProceduralBoneHit-UE5.9-Win64.zip) 并解压 |
+| 源码版 | 需要修改代码、使用其他引擎构建或自行编译 | 克隆 `main` 或使用 [Code → Download ZIP](https://github.com/wangchang00/WcBoneHitReaction/archive/refs/heads/main.zip)。源码版不含预编译文件 |
 
-   ```text
-   MyGame/
-   ├── MyGame.uproject
-   └── Plugins/
-       └── ProceduralBoneHit/
-           ├── ProceduralBoneHit.uplugin
-           ├── Binaries/
-           ├── Intermediate/
-           └── Source/
-   ```
-
+1. 关闭 UE 编辑器。将整个 [ProceduralBoneHit](ProceduralBoneHit/) 文件夹复制到工程的 `Plugins` 目录。若目录不存在，先在 `.uproject` 同级创建它。
+2. 确认插件描述文件位于 `MyGame/Plugins/ProceduralBoneHit/ProceduralBoneHit.uplugin`。使用源码版时，重新生成 C++ 工程文件并编译项目的 Editor 目标。纯蓝图工程也可以先使用 UE 的 `BuildPlugin` 命令打包源码，再复制打包后的插件。
 3. 打开工程，在「编辑 → 插件」中搜索并启用 **Wc Procedural Bone Hit**，按提示重启编辑器。
 
-> [v1.0.0 发布页](https://github.com/wangchang00/WcBoneHitReaction/releases/tag/v1.0.0) 请选 `ProceduralBoneHit-UE5.9-Win64.zip`。该标签下自动生成的 Source code 压缩包仅含说明和校验文件。插件保留了 Wc 反射类型名，已有同名类的工程不能同时加载两份实现。
+> 在 [v1.0.0 发布页](https://github.com/wangchang00/WcBoneHitReaction/releases/tag/v1.0.0) 请选 `ProceduralBoneHit-UE5.9-Win64.zip`。该标签下自动生成的 Source code 压缩包仅含说明和校验文件。插件保留了 Wc 反射类型名，已有同名类的工程不能同时加载两份实现。
 
 ### 2. 创建受击配置
 
@@ -39,7 +32,7 @@ UE 5.9 程序化骨骼受击插件。命中后，受击方调用一次 `AddHit`�
 3. 使用标准人偶骨架时，在空白配置中点击「应用 Mannequin 骨骼预设」，检查 11 个部位的骨名后保存。已有部位时预设不会覆盖配置，可复制资产后再调整。
 4. 自定义骨架可先配置一个部位。把要检测的骨骼加入 `HitBones`，再在 `Links` 中添加至少一根要转动的骨骼，设置大于零的 `Weight`。先在[编辑器预览](#配置与预览)中确认该部位能响应。
 
-插件没有捆绑模型、动画或测试工程资源。演示配置和动画蓝图只存在于独立的 `BoneHitPluginDemo` 工程。
+角色模型、动画及受击配置资产由接入项目提供。
 
 ### 3. 给受击方添加组件
 

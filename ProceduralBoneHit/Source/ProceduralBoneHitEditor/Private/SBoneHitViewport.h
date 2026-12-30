@@ -50,7 +50,6 @@ public:
 	float Rate = 1.f;
 
 private:
-	friend class FWcBoneHitEditorTest;
 	struct FHitOverlay;
 	virtual TSharedRef<FEditorViewportClient> MakeEditorViewportClient() override;
 	virtual FReply OnPreviewMouseButtonDown(const FGeometry& Geometry, const FPointerEvent& Event) override;
